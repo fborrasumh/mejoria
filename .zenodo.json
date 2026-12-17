@@ -1,0 +1,42 @@
+{
+  "title": "MejorIA — herramienta IA para la academia (UMH)",
+  "upload_type": "software",
+  "description": "<p>App de la asignatura 3486 Biotecnología y Mejora Vegetal (Máster Universitario en Ingeniería Agronómica, Escuela Politécnica Superior de Orihuela, UMH), construida a partir de su Guía Docente 2026-2027. Simulador de un programa de mejora asistida por marcadores en seis etapas (población de mapeo y marcadores, disección de QTL, retrocruzamiento asistido, organización del equipo y protección y registro de la variedad), con un motor genético determinista; práctica adaptativa por resultado de aprendizaje (modelo Elo, repaso espaciado y problemas con solución calculada por el código) y panel del profesorado (validación de ítems, analítica de ítems, exportación a Moodle XML y GIFT, página para el alumnado). La IA actúa solo como tutor socrático, con la clave del usuario, y no pone notas. Interfaz en español, inglés y portugués.</p><p><em>App for course 3486 Plant Biotechnology and Breeding (Master's in Agricultural Engineering, UMH): a six-stage marker-assisted breeding programme simulator, adaptive practice by learning outcome and a teacher panel. Spanish, English and Portuguese.</em></p><p>Aplicación web de un solo fichero (HTML/JS, sin backend); funciona íntegramente en el navegador y la clave de IA se guarda localmente. Parte del catálogo <a href=\"https://fborrasumh.github.io/ia/\">Herramientas IA para la academia</a> (Universidad Miguel Hernández de Elche).</p><p>App: <a href=\"https://fborrasumh.github.io/mejoria/\">https://fborrasumh.github.io/mejoria/</a></p>",
+  "creators": [
+    {
+      "name": "Borrás Rocher, Fernando",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-5519-4573"
+    },
+    {
+      "name": "García Martínez, Santiago",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-8586-4064"
+    },
+    {
+      "name": "Alonso Sanchis, Aranzazu",
+      "affiliation": "Universidad Miguel Hernández de Elche",
+      "orcid": "0000-0002-2292-9385"
+    }
+  ],
+  "license": "MIT",
+  "version": "1.0.0",
+  "language": "spa",
+  "keywords": [
+    "inteligencia artificial",
+    "docencia universitaria",
+    "Universidad Miguel Hernández",
+    "mejora genética vegetal",
+    "QTL",
+    "retrocruzamiento asistido por marcadores",
+    "aprendizaje adaptativo",
+    "simulador"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/fborrasumh/mejoria/tree/main",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    }
+  ]
+}
