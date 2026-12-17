@@ -1,5 +1,7 @@
 # MejorIA
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25336331.svg)](https://doi.org/10.5281/zenodo.25336331)
+
 Biotecnología y Mejora Vegetal: programa de mejora simulado y práctica adaptativa. Aplicación web de un solo fichero.
 
 **Usar la app:** https://fborrasumh.github.io/mejoria/
@@ -61,7 +63,7 @@ ORCID: Fernando Borrás Rocher [0000-0002-5519-4573](https://orcid.org/0000-0002
 
 ## Cómo citar
 
-Borrás Rocher, F. y García Martínez, S. y Alonso Sanchis, A. (2026). *MejorIA* (v1.0.0) [Software]. (DOI en trámite)
+Borrás Rocher, F. y García Martínez, S. y Alonso Sanchis, A. (2026). *MejorIA* (v1.0.0) [Software]. https://doi.org/10.5281/zenodo.25336331
 
 ## Adoptarla en otra asignatura o universidad
 
